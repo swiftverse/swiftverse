@@ -1,12 +1,9 @@
 ### Hi there 
 
 
--    I’m currently working on SwiftUI ...
--    I’m looking to collaborate on SwiftUI...
--    Education: MCA...
-I also have completed Oracle Certified Associate Certification, i have worked on Action Script 3.0, ASP, Struts in Java, currently i am working on SwiftUI. 
-I am open to work and collaborate on projects which require SwiftUI implementation. 
-
+I test AI models in ways you can see for yourself, and I share the code and every result.
+I also run AI Career Shield (https://aicareershield.com): free AI courses and career tools for people over 45.
 My medium profile - https://medium.com/@amitsrivastava115
+My Web - https://aicareershield.com
 
 
